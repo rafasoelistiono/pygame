@@ -1,0 +1,155 @@
+📚 Struktur Tema Belajar Pygame (10 Pertemuan)
+Pertemuan 1 – Pengenalan Pygame
+
+Instalasi & setup
+
+Struktur dasar Pygame (init, window, loop, quit)
+
+Warna & bentuk dasar (circle, rect, line)
+
+Latihan: Ubah ukuran layar, warna, dan gambar beberapa bentuk
+
+🎯 Kompetensi: Menguasai struktur program dasar Pygame
+
+Pertemuan 2 – Kontrol Keyboard
+
+Event KEYDOWN & KEYUP
+
+pygame.key.get_pressed()
+
+Menggerakkan objek dengan panah
+
+Batas layar (objek tidak keluar layar)
+
+Mini Project: Tangkap Bola v1 (bola jatuh → ditangkap kotak)
+
+🎯 Kompetensi: Bisa mengontrol objek dengan keyboard
+
+Pertemuan 3 – Gambar & Sprite
+
+Menampilkan gambar (pygame.image.load)
+
+Mengubah ukuran gambar (pygame.transform.scale)
+
+Membuat sprite player & objek musuh
+
+Latihan: Ganti bentuk kotak/bola jadi gambar karakter
+
+🎯 Kompetensi: Menggunakan gambar sebagai sprite
+
+Pertemuan 4 – Animasi & Gerakan Otomatis
+
+Menggerakkan objek otomatis (misalnya musuh bergerak sendiri)
+
+Mengatur FPS (pygame.time.Clock)
+
+Membuat objek memantul di tepi layar
+
+Mini Project: Bola memantul di layar
+
+🎯 Kompetensi: Memahami animasi sederhana & FPS control
+
+Pertemuan 5 – Collision (Tabrakan)
+
+pygame.Rect & fungsi colliderect()
+
+Collision lingkaran (jarak antar pusat)
+
+Menggunakan collision untuk gameplay (misalnya bola kena paddle)
+
+Mini Project: Tangkap Bola v2 (bola lebih banyak + collision)
+
+🎯 Kompetensi: Mendeteksi & menggunakan tabrakan
+
+Pertemuan 6 – Suara & Musik
+
+Memutar musik background (pygame.mixer.music)
+
+Memutar sound effect (pygame.mixer.Sound)
+
+Efek suara saat tabrakan, skor, game over
+
+Mini Project: Tangkap Bola v3 (ada musik & sound effect)
+
+🎯 Kompetensi: Menggunakan audio untuk mendukung gameplay
+
+Pertemuan 7 – Sistem Skor & Level
+
+Menambahkan skor (pygame.font.SysFont)
+
+Menampilkan teks ke layar
+
+Menambahkan nyawa (life)
+
+Membuat sistem level (misalnya bola makin cepat jika skor naik)
+
+Mini Project: Tangkap Bola v4 (skor + nyawa + level)
+
+🎯 Kompetensi: Membuat scoring system & level progresif
+
+Pertemuan 8 – Mouse & Input Tambahan
+
+Menggerakkan objek dengan mouse (pygame.mouse.get_pos())
+
+Klik mouse untuk aksi (pygame.MOUSEBUTTONDOWN)
+
+Perbandingan kontrol keyboard vs mouse
+
+Latihan: Buat game sederhana "klik bola" → klik untuk skor
+
+🎯 Kompetensi: Menggunakan input mouse di Pygame
+
+Pertemuan 9 – Menu & Scene Management
+
+Membuat layar menu (Start, Exit)
+
+Membuat layar game over & restart
+
+Switch antar scene (menu → game → game over)
+
+Mini Project: Tangkap Bola v5 (ada menu utama & game over screen)
+
+🎯 Kompetensi: Membuat navigasi dalam game
+
+Pertemuan 10 – Project Akhir (Game Lengkap)
+
+🎯 Project: “Catch the Falling Objects+” (Game Lengkap)
+Fitur:
+
+Player bergerak (keyboard/mouse)
+
+Banyak bola/objek jatuh dengan variasi kecepatan & ukuran
+
+Skor & nyawa
+
+Musik + sound effect
+
+Level system (objek makin banyak & cepat seiring skor)
+
+Menu utama + game over screen
+
+Bonus: power-up (misalnya tambahan nyawa, slow motion, double score)
+
+🎯 Kompetensi: Bisa membuat game Pygame sederhana yang utuh, dari menu → gameplay → game over
+
+🔑 Alur Belajar
+
+Dasar Pygame & bentuk
+
+Kontrol keyboard
+
+Sprite & gambar
+
+Animasi otomatis
+
+Collision
+
+Audio (musik & sound)
+
+Skor, nyawa, level
+
+Kontrol mouse
+
+Menu & scene
+
+Project akhir game lengkap
