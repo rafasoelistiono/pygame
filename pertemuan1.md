@@ -63,6 +63,9 @@ pygame.draw.rect(screen, (0, 0, 255), (200, 150, 100, 50))
 
 # Garis hijau
 pygame.draw.line(screen, (0, 255, 0), (0, 0), (800, 600), 5)
+
+titik_segitiga = [(100, 400), (300, 500), (500, 400)]
+pygame.draw.polygon(screen, MERAH, titik_segitiga)
 ```
 
 ---
